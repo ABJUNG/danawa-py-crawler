@@ -1,4 +1,4 @@
-# PC 부품 가격 정보 포털 + AI 견적 추천 시스템
+# PC 부품 가격 정보 포털 + AI 견적 추천 시스템 다 나올지도?
 
 > **Danawa Parts Price Portal with AI PC Builder**
 
